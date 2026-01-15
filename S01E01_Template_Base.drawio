@@ -1,0 +1,62 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="1SImLVEd-e3gasgqehp7">
+    <mxGraphModel dx="1412" dy="861" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+      <root>
+        <object label="" Project="TEST PROJECT" Version="1.0" Date="2026-01-01" Author="Marcelo RAMIREZ" id="0">
+          <mxCell />
+        </object>
+        <mxCell id="1" parent="0" />
+        <mxCell id="34yvLG-U49H84dzkYRjR-60" value="" style="shape=table;startSize=0;container=1;collapsible=0;childLayout=tableLayout;fontSize=12;strokeWidth=1;swimlaneLine=1;fontFamily=Courier New;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="900" y="740" width="243" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-61" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" parent="34yvLG-U49H84dzkYRjR-60" vertex="1">
+          <mxGeometry width="243" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-63" value="Author" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;fontFamily=Verdana;align=left;spacingLeft=10;" parent="34yvLG-U49H84dzkYRjR-61" vertex="1">
+          <mxGeometry width="93" height="20" as="geometry">
+            <mxRectangle width="93" height="20" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-73" value="Marcelo RAMIREZ" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;fontFamily=Verdana;align=left;spacingLeft=10;" parent="34yvLG-U49H84dzkYRjR-61" vertex="1">
+          <mxGeometry x="93" width="150" height="20" as="geometry">
+            <mxRectangle width="150" height="20" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-65" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;spacingLeft=6;" parent="34yvLG-U49H84dzkYRjR-60" vertex="1">
+          <mxGeometry y="20" width="243" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-67" value="Version" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;fontFamily=Verdana;align=left;spacingLeft=10;" parent="34yvLG-U49H84dzkYRjR-65" vertex="1">
+          <mxGeometry width="93" height="20" as="geometry">
+            <mxRectangle width="93" height="20" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-74" value="1.0" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;fontFamily=Verdana;align=left;spacingLeft=10;" parent="34yvLG-U49H84dzkYRjR-65" vertex="1">
+          <mxGeometry x="93" width="150" height="20" as="geometry">
+            <mxRectangle width="150" height="20" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-69" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;spacingLeft=5;" parent="34yvLG-U49H84dzkYRjR-60" vertex="1">
+          <mxGeometry y="40" width="243" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-71" value="Date" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;fontFamily=Verdana;align=left;spacingLeft=10;" parent="34yvLG-U49H84dzkYRjR-69" vertex="1">
+          <mxGeometry width="93" height="20" as="geometry">
+            <mxRectangle width="93" height="20" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-75" value="2026-01-15" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=12;horizontal=1;fontFamily=Verdana;align=left;spacingLeft=10;" parent="34yvLG-U49H84dzkYRjR-69" vertex="1">
+          <mxGeometry x="93" width="150" height="20" as="geometry">
+            <mxRectangle width="150" height="20" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-100" value="SYSTEM ARCHITECTURE" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Verdana;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="415" y="740" width="485" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="34yvLG-U49H84dzkYRjR-101" value="Base" parent="0" />
+        <mxCell id="34yvLG-U49H84dzkYRjR-102" value="Infra" parent="0" />
+        <mxCell id="34yvLG-U49H84dzkYRjR-103" value="Flows" parent="0" />
+        <mxCell id="34yvLG-U49H84dzkYRjR-104" value="Security" parent="0" />
+        <mxCell id="34yvLG-U49H84dzkYRjR-105" value="Notes" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
