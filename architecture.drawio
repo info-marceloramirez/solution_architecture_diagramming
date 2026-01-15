@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net" version="29.3.2">
+  <diagram name="Page-1" id="page1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1"
+                  arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827"
+                  background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Azure Data Factory -->
+        <mxCell id="adf" value="Azure Data Factory"
+                style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=14;align=center;verticalAlign=middle;strokeWidth=1;"
+                vertex="1" parent="1">
+          <mxGeometry x="140" y="200" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Storage Account -->
+        <mxCell id="stg" value="Storage Account"
+                style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Verdana;fontSize=14;align=center;verticalAlign=middle;strokeWidth=1;"
+                vertex="1" parent="1">
+          <mxGeometry x="520" y="200" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Connector -->
+        <mxCell id="edge1"
+                style="endArrow=block;html=1;rounded=0;strokeWidth=2;"
+                edge="1" parent="1" source="adf" target="stg">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
